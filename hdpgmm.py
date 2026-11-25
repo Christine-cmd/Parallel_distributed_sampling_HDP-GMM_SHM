@@ -178,7 +178,8 @@ class Gaussian: # a variable of the Gaussian class represents a component in the
         sign, res = np.linalg.slogdet(self.covar)
         lognum = gammaln((d+df)/2.)
         logdenom = gammaln(df/2.) + d/2.*np.log(df*np.pi) + 1/2.*res + (d+df)/2.*np.log(1+1./df * x_mu * self.covar.I * x_mu.transpose())
-        return lognum-logdenom
+        # return lognum-logdenom
+        return np.float64(np.asarray(lognum - logdenom).item())  # scalar, so that NumPy >= 2.5 can store it (same value)
     
 class GibbsSampler(object):
     """
