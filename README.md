@@ -48,8 +48,14 @@ A parallel distributed Gibbs sampler is developed to improve posterior-inference
 ├── TVI-DPGMM_5seeds.ipynb
 │   └── Truncated variational-inference experiments
 │
-├── TFVI-DPGMM_revision_5seeds.ipynb
+├── TVI-DPGMM_kmeans_search_5seeds.ipynb
+│   └── Truncated variational inference with an ELBO-based search over k-means initializations
+│
+├── TFVI-DPGMM_5seeds.ipynb
 │   └── Truncation-free variational-inference experiments
+│
+├── TFVI-DPGMM_kmeans_search_5seeds.ipynb
+│   └── Truncation-free variational inference with an ELBO-based search over k-means initializations
 │
 ├── Outlier_detectors_5seeds.ipynb
 │   └── Comparative experiments using conventional outlier detectors
@@ -66,5 +72,6 @@ A parallel distributed Gibbs sampler is developed to improve posterior-inference
 ├── model_loglikelihood.py
 │   └── Computation of model log marginal likelihood
 │
-└── [dataset file]
+└── TF_mag_numerical_8class_1000features_20dB.csv
     └── Dataset used for the numerical case study
+```
